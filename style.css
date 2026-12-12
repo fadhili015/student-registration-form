@@ -1,0 +1,92 @@
+/*
+ * Stylesheet for the Student Registration Form.
+ *
+ *  - light gray window background
+ *  - green Register button
+ *  - red text for error messages
+ */
+
+/* Light gray background for the whole window */
+.root {
+    -fx-background-color: #f0f0f0;
+}
+
+/* Title in the top region of the BorderPane */
+#title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* White card holding the GridPane, for a little depth on the gray window */
+#formGrid {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #d0d0d0;
+    -fx-border-radius: 8;
+}
+
+/* Field labels */
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #333333;
+}
+
+/* Inputs */
+.text-field, .combo-box, .date-picker {
+    -fx-font-size: 13px;
+    -fx-padding: 6 8;
+}
+
+.text-area {
+    -fx-font-size: 13px;
+}
+
+/* ----- Green Register button ----- */
+#registerBtn {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 8 24;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+#registerBtn:hover {
+    -fx-background-color: #2ecc71;
+}
+
+#registerBtn:armed {
+    -fx-background-color: #1e8449;
+}
+
+/* ----- Clear button (neutral) ----- */
+#clearBtn {
+    -fx-background-color: #bdc3c7;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+    -fx-padding: 8 24;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+#clearBtn:hover {
+    -fx-background-color: #a5b1b8;
+}
+
+/* ----- Status label: red by default for errors ----- */
+#statusLabel {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Red text for error messages */
+#statusLabel.error {
+    -fx-text-fill: #c0392b;
+}
+
+/* Green text when registration succeeds */
+#statusLabel.success {
+    -fx-text-fill: #27ae60;
+}
